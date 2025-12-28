@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.0.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsAspireHost>true</IsAspireHost>
+    <UserSecretsId>045cc205-c3a8-4441-a4ec-d6c94de886d5</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.3.1" />
+    <PackageReference Include="Aspire.Hosting.MongoDB" Version="9.3.1" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="9.3.1" />
+    <PackageReference Include="Aspire.Hosting.SqlServer" Version="9.3.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\ApiGateway.Yarp\ApiGateway.Yarp.csproj" />
+    <ProjectReference Include="..\..\AuthService.API\AuthService.API.csproj" />
+    <ProjectReference Include="..\..\CharService.API\CharService.API.csproj" />
+    <ProjectReference Include="..\..\PostService.API\PostService.API.csproj" />
+    <ProjectReference Include="..\..\UserProfileService.API\UserProfileService.API.csproj" />
+  </ItemGroup>
+
+</Project>

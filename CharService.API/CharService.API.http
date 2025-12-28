@@ -1,0 +1,6 @@
+@CharService.API_HostAddress = http://localhost:5277
+
+GET {{CharService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
